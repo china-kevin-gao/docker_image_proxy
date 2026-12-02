@@ -1,5 +1,6 @@
-nginx:1.30.6
-#rom/prometheus:3.15.0
+docker.io/rancher/local-path-provisioner:v0.0.38
+#nginx:1.30.6
+#prom/prometheus:3.15.0
 #prom/alertmanager:0.34.1
 #prom/blackbox_exporter:0.29.0
 #prom/graphite_exporter:0.17.0
