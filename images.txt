@@ -1,4 +1,6 @@
-docker.io/rancher/local-path-provisioner:v0.0.38
+minio/minio:RELEASE.2026-09-19T17-05-25Z
+#minio/minio:RELEASE.2023-07-21T21-12-44Z
+#docker.io/rancher/local-path-provisioner:v0.0.38
 #nginx:1.30.6
 #prom/prometheus:3.15.0
 #prom/alertmanager:0.34.1
