@@ -1,5 +1,6 @@
-minio/minio:RELEASE.2024-08-17T01-24-54Z
-minio/minio.RELEASE.2026-09-19T17-05-25Z
+
+minio/minio:RELEASE.2026-09-19T17-05-25Z
+#minio/minio:RELEASE.2024-08-17T01-24-54Z
 #minio/minio:RELEASE.2023-07-21T21-12-44Z
 #docker.io/rancher/local-path-provisioner:v0.0.38
 #nginx:1.30.6
